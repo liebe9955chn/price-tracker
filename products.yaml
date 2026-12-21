@@ -148,3 +148,8 @@ products:
   #   must_include: ["Y32GH"]
   #   min_price: 5000
   #   max_price: 20000
+
+  - name: "LEGO 40767 寶寶"
+    category: 樂高
+    keywords: ["樂高 40767", "LEGO 40767"]
+    must_include: ["40767"]
